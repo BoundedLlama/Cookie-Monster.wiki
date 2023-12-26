@@ -1,0 +1,10 @@
+body {
+  width: 200px;
+  padding: 10px;
+}
+
+button {
+  padding: 5px 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
